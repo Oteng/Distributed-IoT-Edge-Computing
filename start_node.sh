@@ -1,0 +1,2 @@
+# script to simulate Raspberry Pi 4 nodes
+qemu-system-aarch64  -machine virt -cpu cortex-a72 -m 2G -smp 4 -kernel kernel8.img  -append "root=/dev/vda2 rw rootwait console=ttyAMA0"  -drive if=none,file=./drives/node1.img,format=raw,id=hd  -device virtio-blk-device,drive=hd  -netdev user,id=net0,hostfwd=tcp::2222-:22 -device virtio-net-device,netdev=net0 -nographic

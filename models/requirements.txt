@@ -1,0 +1,8 @@
+ultralytics
+huggingface-hub
+opencv-python
+numpy
+scikit-learn
+chronos-forecasting
+pandas
+paho-mqtt
